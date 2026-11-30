@@ -862,3 +862,17 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-11-29 15:22,A59,Langzaam rijdend verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Tussen Oosterhout (33) en knooppunt Hooipolder.,Bergingswerkzaamheden,5.0,2100,51.68729,4.885205,2026-11-26 09:57,10005568882
 2026-11-29 22:52,A59,Langzaam rijdend verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Tussen Oosterhout (33) en knooppunt Hooipolder.,Bergingswerkzaamheden,5.0,2100,51.68729,4.885205,2026-11-26 09:57,10005568882
 2026-11-30 04:05,A59,Langzaam rijdend verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Tussen Oosterhout (33) en knooppunt Hooipolder.,Bergingswerkzaamheden,5.0,2100,51.68729,4.885205,2026-11-26 09:57,10005568882
+2026-11-30 14:23,A2,Stilstaand verkeer,Utrecht - 's-Hertogenbosch,Tussen Culemborg (13) en Beesd (14).,,9.0,2300,51.901566,5.187659,2026-11-30 10:10,10005574416
+2026-11-30 14:23,A2,Stilstaand verkeer,'s-Hertogenbosch - Utrecht,Op de verbindingsweg van de A2 vanuit 's-Hertogenbosch naar de A27 richting Almere.,Incident op aansluitende weg,4.0,700,51.98356,5.1083574,2026-11-30 12:28,10005574490
+2026-11-30 14:23,A2,Langzaam rijdend verkeer,Utrecht - 's-Hertogenbosch,Tussen Beesd (14) en de Martinus Nijhoffbrug.,,14.0,6900,51.830364,5.25379,2026-11-30 14:05,10005574544
+2026-11-30 14:23,A4,Stilstaand verkeer,Den Haag - Rotterdam,Tussen Delft (14) en de Ketheltunnel.,,13.0,3800,51.94826,4.354541,2026-11-30 14:13,10005574554
+2026-11-30 14:23,A15,Stilstaand verkeer,Ridderkerk - Europoort,Tussen Brielle (12) en Havens 6200-7000 (9).,Veiligheidsmaatregelen,17.0,5600,51.937744,4.12001,2026-11-30 13:48,10005574532
+2026-11-30 14:23,A16,Stilstaand verkeer,Rotterdam - Breda,Tussen knooppunt Terbregseplein en de Van Brienenoordbrug.,Spoedreparatie,34.0,4500,51.905922,4.541291,2026-11-30 13:57,10005574539
+2026-11-30 14:23,A16,Stilstaand verkeer op parallelrijbaan,Rotterdam - Breda,Op de parallelbaan. Tussen knooppunt Terbregseplein en de Van Brienenoordbrug.,Spoedreparatie,21.0,3100,51.906216,4.540879,2026-11-30 14:09,10005574549
+2026-11-30 14:23,A16,Stilstaand verkeer,Breda - Rotterdam,Tussen knooppunt Ridderkerk-Noord en de Van Brienenoordbrug.,Spoedreparatie,25.0,2800,51.903496,4.543309,2026-11-30 14:13,10005574552
+2026-11-30 14:23,A16,Stilstaand verkeer op parallelrijbaan,Breda - Rotterdam,Op de parallelbaan. Tussen knooppunt Ridderkerk-Noord en de Van Brienenoordbrug.,,15.0,2400,51.903442,4.543509,2026-11-30 14:16,10005574556
+2026-11-30 14:23,A20,Langzaam rijdend verkeer,Gouda - Hoek van Holland,Tussen knooppunt Gouwe en Nieuwerkerk aan den IJssel (17).,,6.0,2873,51.998276,4.648383,2026-11-30 14:12,10005574551
+2026-11-30 14:23,A27,Stilstaand verkeer,Gorinchem - Utrecht,Tussen knooppunt Everdingen en Nieuwegein (28).,Spoedreparatie,16.0,4000,52.017986,5.124201,2026-11-30 10:21,10005574425
+2026-11-30 14:23,A58,Stilstaand verkeer,Breda - Eindhoven,Tussen knooppunt De Baars en Moergestel (9).,,6.0,2200,51.53489,5.18145,2026-11-30 14:17,10005574560
+2026-11-30 14:23,A59,Langzaam rijdend verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Tussen Oosterhout (33) en knooppunt Hooipolder.,Bergingswerkzaamheden,5.0,2100,51.68729,4.885205,2026-11-26 09:57,10005568882
+2026-11-30 14:23,A73,Stilstaand verkeer,Maasbracht - Nijmegen,Tussen knooppunt Het Vonderen en de Roertunnel.,,19.0,3500,51.169598,5.973804,2026-11-30 14:05,10005574545
