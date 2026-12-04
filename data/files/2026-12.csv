@@ -10,3 +10,8 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-02 18:46,N44,Stilstaand verkeer,Amsterdam - Den Haag,Tussen knooppunt Ommedijk en Voorschoten.,,15.0,2600,52.141827,4.414984,2026-12-02 16:10,10005580031
 2026-12-03 20:04,A27,Stilstaand verkeer,Almere - Utrecht,Tussen knooppunt Eemnes en Hilversum (33).,Er ligt rommel op de weg,13.0,1900,52.2092,5.206837,2026-12-03 19:58,10005583872
 2026-12-03 20:04,A59,Langzaam rijdend verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Tussen Oosterhout (33) en knooppunt Hooipolder.,Bergingswerkzaamheden,5.0,2100,51.68729,4.885205,2026-11-26 09:57,10005568882
+2026-12-04 10:54,A4,Stilstaand verkeer,Amsterdam - Rotterdam,Tussen knooppunt Hofvliet en knooppunt Ypenburg.,Ongeval(len),24.0,6100,52.04679,4.355914,2026-12-04 10:27,10005584066
+2026-12-04 10:54,A15,Stilstaand verkeer,Gorinchem - Ridderkerk,Tussen Sliedrecht-West (24) en Papendrecht (23).,,10.0,2500,51.84049,4.707257,2026-12-04 10:50,10005584073
+2026-12-04 10:54,A58,Stilstaand verkeer,Eindhoven - Tilburg,Tussen Best (7) en Moergestel (9).,,7.0,2400,51.500423,5.296548,2026-12-04 10:47,10005584071
+2026-12-04 10:54,A59,Langzaam rijdend verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Tussen Oosterhout (33) en knooppunt Hooipolder.,Bergingswerkzaamheden,5.0,2100,51.68729,4.885205,2026-11-26 09:57,10005568882
+2026-12-04 10:54,A59,Stilstaand verkeer,'s-Hertogenbosch - Knooppunt Zonzeel,Tussen Waspik (35) en knooppunt Hooipolder.,Eerder ongeval,14.0,4500,51.687397,4.883652,2026-12-04 06:45,10005583962
