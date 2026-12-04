@@ -15,3 +15,9 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-04 10:54,A58,Stilstaand verkeer,Eindhoven - Tilburg,Tussen Best (7) en Moergestel (9).,,7.0,2400,51.500423,5.296548,2026-12-04 10:47,10005584071
 2026-12-04 10:54,A59,Langzaam rijdend verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Tussen Oosterhout (33) en knooppunt Hooipolder.,Bergingswerkzaamheden,5.0,2100,51.68729,4.885205,2026-11-26 09:57,10005568882
 2026-12-04 10:54,A59,Stilstaand verkeer,'s-Hertogenbosch - Knooppunt Zonzeel,Tussen Waspik (35) en knooppunt Hooipolder.,Eerder ongeval,14.0,4500,51.687397,4.883652,2026-12-04 06:45,10005583962
+2026-12-04 19:38,A1,Langzaam rijdend verkeer,Hengelo - Osnabrück,Tussen Oldenzaal-Zuid (33) en Duitsland.,Door grenscontrole,10.0,4300,52.31377,7.043839,2026-12-04 12:25,10005584118
+2026-12-04 19:38,A2,Stilstaand verkeer,Eindhoven - Maastricht,Tussen knooppunt Batadorp en knooppunt Leenderheide.,Brandend voertuig,27.0,3600,51.40559,5.465884,2026-12-04 19:18,10005584949
+2026-12-04 19:38,A16,Stilstaand verkeer op parallelrijbaan,Breda - Rotterdam,Op de parallelbaan. Tussen knooppunt Ridderkerk-Noord en Capelle a/d IJssel (25).,Bergingswerkzaamheden,33.0,3600,51.90828,4.540079,2026-12-04 18:55,10005584941
+2026-12-04 19:38,A58,Stilstaand verkeer,Tilburg - Breda,Tussen Tilburg-Centrum Oost (10) en Tilburg-Centrum West (11).,,13.0,1300,51.53531,5.095942,2026-12-04 19:34,10005584954
+2026-12-04 19:38,A59,Langzaam rijdend verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Tussen Oosterhout (33) en knooppunt Hooipolder.,Bergingswerkzaamheden,5.0,2100,51.68729,4.885205,2026-11-26 09:57,10005568882
+2026-12-04 19:38,N2,Langzaam rijdend verkeer,Batadorp - Leenderheide,Tussen A67: De Hogt/Randweg N2-West en Waalre (33).,,5.0,2000,51.40543,5.480712,2026-12-04 19:35,10005584955
