@@ -34,3 +34,34 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-06 23:55,A59,Langzaam rijdend verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Tussen Oosterhout (33) en knooppunt Hooipolder.,Bergingswerkzaamheden,5.0,2100,51.68729,4.885205,2026-11-26 09:57,10005568882
 2026-12-07 04:59,A15,Stilstaand verkeer,Ridderkerk - Rotterdam Maasvlakte,Tussen Havens 5700-6200 (10) en A15: Oostvoorne.,Brand in de buurt van de weg,7.0,2200,51.933987,4.105059,2026-12-07 04:34,10005585418
 2026-12-07 04:59,A59,Langzaam rijdend verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Tussen Oosterhout (33) en knooppunt Hooipolder.,Bergingswerkzaamheden,5.0,2100,51.68729,4.885205,2026-11-26 09:57,10005568882
+2026-12-07 15:56,A1,Stilstaand verkeer,Hengelo - Osnabrück,Tussen De Lutte (34) en Duitsland.,Door grenscontrole,6.0,2100,52.31377,7.043839,2026-12-07 14:30,10005586689
+2026-12-07 15:56,A1,Stilstaand verkeer,Amsterdam - Apeldoorn,Tussen knooppunt Hoevelaken en Barneveld (15).,,6.0,2000,52.16545,5.47593,2026-12-07 15:54,10005586809
+2026-12-07 15:56,A2,Langzaam rijdend verkeer,Belgische grens - Eindhoven,Tussen Gronsveld (56) en knooppunt Kruisdonk.,Eerder pechgeval,8.0,3900,50.85934,5.714564,2026-12-07 14:58,10005586706
+2026-12-07 15:56,A2,Langzaam rijdend verkeer,Utrecht - 's-Hertogenbosch,Tussen Geldermalsen (15) en Waardenburg (16).,,7.0,4900,51.837086,5.247734,2026-12-07 15:51,10005586803
+2026-12-07 15:56,A4,Langzaam rijdend verkeer,Den Haag - Rotterdam,Tussen Schiedam-Noord (10) en knooppunt Benelux.,,8.0,3800,51.88484,4.380697,2026-12-07 15:27,10005586733
+2026-12-07 15:56,A4,Langzaam rijdend verkeer,Amsterdam - Rotterdam,Tussen Leidschendam (8) en Den Haag-Zuid (12).,,13.0,7800,52.0165,4.315073,2026-12-07 15:33,10005586747
+2026-12-07 15:56,A4,Stilstaand verkeer,Amsterdam - Den Haag,Tussen Hoofddorp-Zuid (3a) en knooppunt Burgerveen.,,14.0,3800,52.247955,4.668822,2026-12-07 15:38,10005586757
+2026-12-07 15:56,A5,Stilstaand verkeer,Hoofddorp - Amsterdam,Op de verbindingsweg van de A5 vanuit Hoofddorp naar de A9 richting Alkmaar.,,3.0,1100,52.363388,4.728195,2026-12-07 15:50,10005586807
+2026-12-07 15:56,A7,Langzaam rijdend verkeer,Zaanstad - Hoorn,Tussen Zaanstad-'t Kalf (2) en Wijdewormer (3).,,7.0,3500,52.494473,4.897515,2026-12-07 15:34,10005586750
+2026-12-07 15:56,A7,Langzaam rijdend verkeer,Zaanstad - Hoorn,Tussen Wijdewormer (3) en Purmerend (5).,,3.0,2100,52.508488,4.935978,2026-12-07 15:54,10005586812
+2026-12-07 15:56,A9,Langzaam rijdend verkeer,Amstelveen - Alkmaar,Tussen knooppunt Badhoevedorp en Haarlem-Zuid.,,8.0,4500,52.363674,4.727659,2026-12-07 15:46,10005586781
+2026-12-07 15:56,A12,Langzaam rijdend verkeer,Arnhem - Duitse grens,Tussen Zevenaar (29) en knooppunt Oud-Dijk.,,5.0,3400,51.92157,6.125144,2026-12-07 15:48,10005586787
+2026-12-07 15:56,A15,Stilstaand verkeer,Ridderkerk - Gorinchem,Op de verbindingsweg van de A15 vanuit Rotterdam naar de A27 richting Breda.,,5.0,400,51.84229,4.948431,2026-12-07 15:36,10005586754
+2026-12-07 15:56,A15,Stilstaand verkeer,Gorinchem - Ridderkerk,Tussen Hardinxveld-Giessendam (26) en Sliedrecht-West (24).,,10.0,2900,51.82729,4.779711,2026-12-07 15:40,10005586761
+2026-12-07 15:56,A15,Stilstaand verkeer,Ridderkerk - Gorinchem,Tussen Hendrik-Ido-Ambacht (21) en Alblasserdam (22).,,14.0,3600,51.852375,4.674626,2026-12-07 15:51,10005586801
+2026-12-07 15:56,A16,Stilstaand verkeer,Rotterdam - Breda,Tussen knooppunt Ridderkerk-Zuid en de Drechttunnel.,,33.0,5900,51.812115,4.640726,2026-12-07 15:40,10005586762
+2026-12-07 15:56,A16,Langzaam rijdend verkeer,Breda - Rotterdam,Tussen Rotterdam-Kralingen (26) en de Rottemerentunnel.,,8.0,3600,51.958263,4.525147,2026-12-07 15:45,10005586778
+2026-12-07 15:56,A16,Stilstaand verkeer op parallelrijbaan,Rotterdam - Breda,Op de parallelbaan. Tussen Rotterdam-Kralingen (26) en Rotterdam-Feijenoord (24).,,10.0,3600,51.893684,4.558517,2026-12-07 15:52,10005586804
+2026-12-07 15:56,A20,Stilstaand verkeer,Gouda - Hoek van Holland,Tussen knooppunt Terbregseplein en Rotterdam-Delfshaven (12).,,12.0,4200,51.927,4.427913,2026-12-07 15:05,10005586709
+2026-12-07 15:56,A20,Langzaam rijdend verkeer,Hoek van Holland - Gouda,Tussen Prins Alexander (16) en Moordrecht (18).,,9.0,3800,51.984814,4.627198,2026-12-07 15:23,10005586728
+2026-12-07 15:56,A20,Langzaam rijdend verkeer,Gouda - Hoek van Holland,Tussen knooppunt Gouwe en Nieuwerkerk aan den IJssel (17).,,4.0,2300,51.998276,4.648383,2026-12-07 15:54,10005586810
+2026-12-07 15:56,A27,Stilstaand verkeer,Utrecht - Gorinchem,Tussen knooppunt Everdingen en Lexmond (26).,,9.0,3300,51.95564,5.059747,2026-12-07 15:22,10005586727
+2026-12-07 15:56,A27,Stilstaand verkeer,Gorinchem - Breda,Tussen knooppunt Gorinchem en de Merwedebrug.,,8.0,2500,51.82893,4.942995,2026-12-07 15:52,10005586805
+2026-12-07 15:56,A28,Langzaam rijdend verkeer,Amersfoort - Utrecht,Op de verbindingsweg van de A28 vanuit Amersfoort naar de A27 richting Breda.,,5.0,1600,52.078636,5.1592064,2026-12-07 15:37,10005586760
+2026-12-07 15:56,A30,Stilstaand verkeer,Barneveld - Ede,Tussen Barneveld-Noord (5) en Lunteren (3).,Bergingswerkzaamheden,17.0,4800,52.10374,5.58386,2026-12-07 15:33,10005586746
+2026-12-07 15:56,A32,Stilstaand verkeer,Wirdum - Meppel,Tussen Heerenveen (11) en Ter Idzard (9).,Veiligheidsmaatregelen,6.0,2200,52.91908,5.971256,2026-12-07 15:05,10005586710
+2026-12-07 15:56,A35,Stilstaand verkeer,Almelo - Enschede,Tussen Almelo-Zuid (30) en Borne-West (29).,,10.0,2300,52.304287,6.711475,2026-12-07 15:54,10005586811
+2026-12-07 15:56,A50,Stilstaand verkeer,Apeldoorn - Arnhem,Tussen Loenen (23) en knooppunt Waterberg.,Bergingswerkzaamheden,26.0,7200,52.07051,5.944416,2026-12-07 15:26,10005586730
+2026-12-07 15:56,A59,Langzaam rijdend verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Tussen Oosterhout (33) en knooppunt Hooipolder.,Bergingswerkzaamheden,5.0,2100,51.68729,4.885205,2026-11-26 09:57,10005568882
+2026-12-07 15:56,A67,Stilstaand verkeer,Eindhoven - Belgische grens,Tussen Eersel (30) en Hapert (29).,Bergingswerkzaamheden,10.0,2500,51.353653,5.279474,2026-12-07 15:52,10005586806
+2026-12-07 15:56,N57,Langzaam rijdend verkeer,Rotterdam - Voorne-Putten,Tussen Brielle-Noord en Hellevoetsluis/Oudenhoorn.,,4.0,2700,51.85744,4.124384,2026-12-07 15:54,10005586813
