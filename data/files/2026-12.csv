@@ -132,3 +132,10 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-08 16:21,N44,Stilstaand verkeer,Amsterdam - Den Haag,Tussen knooppunt Ommedijk en Voorschoten.,,13.0,2000,52.141827,4.414984,2026-12-08 16:12,10005589304
 2026-12-08 16:21,N57,Stilstaand verkeer,Rotterdam - Voorne-Putten,Tussen Brielle-Noord en Hellevoetsluis/Oudenhoorn.,,6.0,2400,51.857624,4.126264,2026-12-08 16:16,10005589337
 2026-12-08 16:21,N434,Langzaam rijdend verkeer,Wassenaar - Zoeterwoude,Tussen de Corbulotunnel en knooppunt Hofvliet.,,5.0,2500,52.125263,4.472725,2026-12-08 16:01,10005589233
+2026-12-09 14:10,A1,Langzaam rijdend verkeer,Hengelo - Osnabrück,Tussen Oldenzaal-Zuid (33) en Duitsland.,Door grenscontrole,10.0,4900,52.31377,7.043839,2026-12-09 12:38,10005591340
+2026-12-09 14:10,A4,Langzaam rijdend verkeer,Rotterdam - Amsterdam,Tussen Rijswijk-Plaspoelpolder (10) en knooppunt Prins Clausplein.,,4.0,2300,52.05507,4.367423,2026-12-09 14:08,10005591395
+2026-12-09 14:10,A15,Stilstaand verkeer,Ridderkerk - Europoort,Tussen Havens 5700-6200 (10) en Havens 6200-7000 (9).,,7.0,2600,51.93737,4.121282,2026-12-09 13:58,10005591388
+2026-12-09 14:10,A15,Langzaam rijdend verkeer,Gorinchem - Ridderkerk,Tussen Alblasserdam (22) en knooppunt Ridderkerk-Zuid.,,4.0,2600,51.856606,4.611366,2026-12-09 14:07,10005591394
+2026-12-09 14:10,A20,Langzaam rijdend verkeer,Gouda - Hoek van Holland,Tussen knooppunt Gouwe en Nieuwerkerk aan den IJssel (17).,,4.0,2400,51.998276,4.648383,2026-12-09 14:03,10005591392
+2026-12-09 14:10,A27,Stilstaand verkeer,Gorinchem - Utrecht,Tussen knooppunt Everdingen en Nieuwegein (28).,Ongeval met vrachtwagen,11.0,3900,52.019024,5.125136,2026-12-09 13:31,10005591368
+2026-12-09 14:10,A325,Langzaam rijdend verkeer,Nijmegen - Knooppunt Velperbroek,Tussen Elden en Kronenburg.,,5.0,2200,51.962677,5.897426,2026-12-09 14:00,10005591389
