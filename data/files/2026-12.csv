@@ -140,3 +140,9 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-09 14:10,A27,Stilstaand verkeer,Gorinchem - Utrecht,Tussen knooppunt Everdingen en Nieuwegein (28).,Ongeval met vrachtwagen,11.0,3900,52.019024,5.125136,2026-12-09 13:31,10005591368
 2026-12-09 14:10,A325,Langzaam rijdend verkeer,Nijmegen - Knooppunt Velperbroek,Tussen Elden en Kronenburg.,,5.0,2200,51.962677,5.897426,2026-12-09 14:00,10005591389
 2026-12-10 20:47,A2,Langzaam rijdend verkeer,Eindhoven - Maastricht,Tussen Born (47) en Urmond (48).,Defect voertuig,6.0,2300,50.99083,5.784547,2026-12-10 20:37,10005596198
+2026-12-11 10:52,A2,Langzaam rijdend verkeer,Utrecht - 's-Hertogenbosch,Tussen knooppunt Deil en Waardenburg (16).,,5.0,2300,51.844776,5.239981,2026-12-11 10:41,10005596457
+2026-12-11 10:52,A12,Langzaam rijdend verkeer,Arnhem - Duitse grens,Tussen knooppunt Velperbroek en Duiven (28).,,6.0,2800,51.959255,6.028914,2026-12-11 10:47,10005596464
+2026-12-11 10:52,A15,Stilstaand verkeer,Gorinchem - Nijmegen,Op de verbindingsweg van de A15 vanuit Gorinchem naar de A2 richting 's-Hertogenbosch.,,6.0,1200,51.851105,5.2332377,2026-12-11 10:30,10005596449
+2026-12-11 10:52,A16,Stilstaand verkeer,Rotterdam - Breda,Tussen Hendrik-Ido-Ambacht (23) en de Drechttunnel.,,13.0,2300,51.81226,4.640035,2026-12-11 10:49,10005596467
+2026-12-11 10:52,A58,Langzaam rijdend verkeer,Tilburg - Breda,Tussen knooppunt Sint Annabosch en knooppunt Galder.,,9.0,5000,51.52793,4.74327,2026-12-11 10:42,10005596458
+2026-12-11 10:52,A76,Stilstaand verkeer,Geleen - Keulen,Tussen Simpelveld (7) en Duitsland.,,8.0,2300,50.81876,6.024742,2026-12-11 10:44,10005596460
