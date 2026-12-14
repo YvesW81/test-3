@@ -146,3 +146,9 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-11 10:52,A16,Stilstaand verkeer,Rotterdam - Breda,Tussen Hendrik-Ido-Ambacht (23) en de Drechttunnel.,,13.0,2300,51.81226,4.640035,2026-12-11 10:49,10005596467
 2026-12-11 10:52,A58,Langzaam rijdend verkeer,Tilburg - Breda,Tussen knooppunt Sint Annabosch en knooppunt Galder.,,9.0,5000,51.52793,4.74327,2026-12-11 10:42,10005596458
 2026-12-11 10:52,A76,Stilstaand verkeer,Geleen - Keulen,Tussen Simpelveld (7) en Duitsland.,,8.0,2300,50.81876,6.024742,2026-12-11 10:44,10005596460
+2026-12-14 11:36,A4,Stilstaand verkeer,Amsterdam - Den Haag,Tussen Hoogmade (6) en Leiden (7).,Defecte vrachtwagen,13.0,2600,52.129166,4.489389,2026-12-14 11:00,10005599541
+2026-12-14 11:36,A15,Stilstaand verkeer,Ridderkerk - Europoort,Tussen Havens 5500-5700 (11) en Havens 6200-7000 (9).,Door verkeerssituatie gewijzigd,9.0,3000,51.937954,4.119403,2026-12-14 10:39,10005599536
+2026-12-14 11:36,A16,Stilstaand verkeer,Rotterdam - Breda,Tussen knooppunt Terbregseplein en de Van Brienenoordbrug.,,26.0,3500,51.90997,4.538469,2026-12-14 11:08,10005599545
+2026-12-14 11:36,A16,Stilstaand verkeer,Breda - Rotterdam,Tussen knooppunt Ridderkerk-Noord en de Van Brienenoordbrug.,,33.0,2900,51.899193,4.546862,2026-12-14 11:10,10005599546
+2026-12-14 11:36,A16,Stilstaand verkeer op parallelrijbaan,Breda - Rotterdam,Op de parallelbaan. Tussen knooppunt Ridderkerk-Noord en de Van Brienenoordbrug.,,21.0,3300,51.903847,4.543224,2026-12-14 11:12,10005599547
+2026-12-14 11:36,A16,Stilstaand verkeer op parallelrijbaan,Rotterdam - Breda,Op de parallelbaan. Tussen knooppunt Terbregseplein en de Van Brienenoordbrug.,,7.0,2300,51.909584,4.53853,2026-12-14 11:16,10005599548
