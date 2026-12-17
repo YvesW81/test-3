@@ -258,3 +258,75 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-17 09:52,A28,Langzaam rijdend verkeer,Amersfoort - Utrecht,Op de verbindingsweg van de A28 vanuit Amersfoort naar de A27 richting Breda.,,5.0,1900,52.078636,5.1592064,2026-12-17 09:41,10005605992
 2026-12-17 09:52,A50,Langzaam rijdend verkeer,Arnhem - Oss,Tussen knooppunt Ewijk en de Maasbrug.,,7.0,3400,51.80585,5.676351,2026-12-17 09:28,10005605975
 2026-12-17 09:52,A58,Stilstaand verkeer,Breda - Eindhoven,Tussen knooppunt De Baars en Oirschot (8).,,8.0,2800,51.527264,5.208559,2026-12-17 09:37,10005605983
+2026-12-17 16:34,A1,Stilstaand verkeer,Amsterdam - Apeldoorn,Tussen knooppunt Hoevelaken en Barneveld (15).,,6.0,2200,52.16504,5.54558,2026-12-17 16:25,10005606758
+2026-12-17 16:34,A2,Stilstaand verkeer,Eindhoven - Maastricht,Tussen Leenderheide/Randweg N2 en Maarheeze (36).,,25.0,9300,51.323456,5.593024,2026-12-17 15:09,10005606329
+2026-12-17 16:34,A2,Stilstaand verkeer,Utrecht - 's-Hertogenbosch,Tussen Culemborg (13) en Waardenburg (16).,,22.0,8100,51.84185,5.242954,2026-12-17 15:45,10005606490
+2026-12-17 16:34,A2,Langzaam rijdend verkeer,Maastricht - Eindhoven,Tussen Budel (37) en Valkenswaard (34).,,5.0,2800,51.3235,5.593205,2026-12-17 15:52,10005606526
+2026-12-17 16:34,A2,Stilstaand verkeer,Eindhoven - Maastricht,Tussen knooppunt Batadorp en knooppunt De Hogt.,,9.0,2000,51.462807,5.406876,2026-12-17 16:25,10005606759
+2026-12-17 16:34,A2,Stilstaand verkeer,Utrecht - 's-Hertogenbosch,Op de verbindingsweg van de A2 vanuit Amsterdam naar de A12 richting Arnhem.,,6.0,1000,52.061695,5.0867257,2026-12-17 16:27,10005606799
+2026-12-17 16:34,A2,Langzaam rijdend verkeer,'s-Hertogenbosch - Utrecht,Tussen Rosmalen-West (20) en de Maasbrug.,,4.0,2500,51.73193,5.312538,2026-12-17 16:31,10005606807
+2026-12-17 16:34,A2,Langzaam rijdend verkeer op parallelrijbaan,'s-Hertogenbosch - Utrecht,Op de parallelbaan. Tussen knooppunt Hintham en de Maasbrug.,,6.0,3200,51.731255,5.313449,2026-12-17 16:31,10005606806
+2026-12-17 16:34,A4,Langzaam rijdend verkeer,Amsterdam - Den Haag,Tussen Hoogmade (6) en Leiden (7).,,7.0,3300,52.124413,4.48,2026-12-17 14:10,10005606212
+2026-12-17 16:34,A4,Langzaam rijdend verkeer,Amsterdam - Rotterdam,Tussen knooppunt Hofvliet en Rijswijk-Plaspoelpolder (10).,,11.0,6400,52.037163,4.337457,2026-12-17 16:16,10005606696
+2026-12-17 16:34,A4,Langzaam rijdend verkeer,Rotterdam - Den Haag,Tussen knooppunt Kethelplein en Delft (14).,,9.0,4300,51.980705,4.331779,2026-12-17 16:26,10005606767
+2026-12-17 16:34,A4,Stilstaand verkeer,Den Haag - Rotterdam,Tussen Den Hoorn (13) en de Ketheltunnel.,,15.0,6100,51.945457,4.356611,2026-12-17 16:26,10005606768
+2026-12-17 16:34,A4,Langzaam rijdend verkeer,Amsterdam - Den Haag,Tussen knooppunt Hofvliet en Leidschendam (8).,,11.0,5100,52.084858,4.414166,2026-12-17 16:31,10005606808
+2026-12-17 16:34,A6,Stilstaand verkeer,Emmeloord - Joure,Tussen Emmeloord (15) en Lemmer (17).,,8.0,2500,52.773605,5.761787,2026-12-17 16:14,10005606680
+2026-12-17 16:34,A9,Langzaam rijdend verkeer,Diemen - Amstelveen,Tussen knooppunt Holendrecht en Amstelveen (4).,,7.0,3600,52.2922,4.899333,2026-12-17 16:04,10005606603
+2026-12-17 16:34,A9,Langzaam rijdend verkeer,Amstelveen - Alkmaar,Tussen Badhoevedorp (7) en Haarlem-Zuid.,,6.0,4500,52.376442,4.708819,2026-12-17 16:11,10005606653
+2026-12-17 16:34,A10,Langzaam rijdend verkeer,Knooppunt Watergraafsmeer - Knooppunt Coenplein,Tussen Amsterdam-Centrum (12) en Amsterdam-Slotervaart (7).,,13.0,7400,52.342094,4.841421,2026-12-17 15:02,10005606312
+2026-12-17 16:34,A10,Langzaam rijdend verkeer,Knooppunt Coenplein - Knooppunt Amstel,Tussen Amsterdam-Nieuwendam (15) en knooppunt Watergraafsmeer.,,9.0,4600,52.35428,4.964683,2026-12-17 16:19,10005606711
+2026-12-17 16:34,A10,Langzaam rijdend verkeer,Knooppunt Watergraafsmeer - Knooppunt Coenplein,Tussen Volendam (16) en Amsterdam-Tuindorp Oostzaan (18).,,5.0,2600,52.42349,4.900994,2026-12-17 16:21,10005606726
+2026-12-17 16:34,A10,Stilstaand verkeer,Knooppunt Watergraafsmeer - Knooppunt De Nieuwe Meer,Tussen Landsmeer (17) en de Coentunnel.,,11.0,3300,52.412582,4.862481,2026-12-17 16:26,10005606762
+2026-12-17 16:34,A12,Stilstaand verkeer,Utrecht - Duitse grens,Tussen Arnhem-Noord (26) en Duiven (28).,Eerder ongeval,16.0,4800,51.962486,6.016654,2026-12-17 14:59,10005606308
+2026-12-17 16:34,A12,Stilstaand verkeer,Utrecht - Den Haag,Tussen Kanaleneiland (17) en Harmelen (14a).,,18.0,6400,52.07572,5.013995,2026-12-17 16:06,10005606614
+2026-12-17 16:34,A12,Langzaam rijdend verkeer op parallelrijbaan,Utrecht - Den Haag,Op de parallelbaan. Tussen knooppunt Lunetten en Nieuwegein (16).,,9.0,4700,52.06139,5.090073,2026-12-17 16:14,10005606673
+2026-12-17 16:34,A12,Stilstaand verkeer,Utrecht - Den Haag,Tussen Woerden (14) en Nieuwerbrug (13).,,10.0,3400,52.067062,4.826651,2026-12-17 16:22,10005606732
+2026-12-17 16:34,A12,Langzaam rijdend verkeer,Arnhem - Utrecht,Tussen knooppunt Waterberg en knooppunt Grijsoord.,,5.0,2700,52.02858,5.857071,2026-12-17 16:24,10005606746
+2026-12-17 16:34,A12,Langzaam rijdend verkeer,Arnhem - Den Haag,Tussen Bunnik (19) en Houten (18).,,7.0,3100,52.056858,5.120929,2026-12-17 16:27,10005606774
+2026-12-17 16:34,A12,Stilstaand verkeer,Utrecht - Den Haag,Tussen Harmelen (14a) en Woerden (14).,,14.0,3300,52.080605,4.944407,2026-12-17 16:30,10005606797
+2026-12-17 16:34,A15,Langzaam rijdend verkeer,Nijmegen - Gorinchem,Tussen Tiel (33) en Wadenoijen (31).,,8.0,4400,51.888187,5.375266,2026-12-17 14:52,10005606280
+2026-12-17 16:34,A15,Langzaam rijdend verkeer,Ridderkerk - Gorinchem,Tussen Sliedrecht-West (24) en Hardinxveld-Giessendam (26).,,12.0,5200,51.821396,4.822919,2026-12-17 14:54,10005606290
+2026-12-17 16:34,A15,Stilstaand verkeer,Ridderkerk - Gorinchem,Op de verbindingsweg van de A15 vanuit Rotterdam naar de A27 richting Breda.,,7.0,400,51.84229,4.948431,2026-12-17 15:39,10005606464
+2026-12-17 16:34,A15,Stilstaand verkeer,Gorinchem - Nijmegen,Tussen knooppunt Deil en Wadenoijen (31).,,18.0,6600,51.868324,5.335313,2026-12-17 15:56,10005606553
+2026-12-17 16:34,A15,Stilstaand verkeer,Gorinchem - Nijmegen,Op de verbindingsweg van de A15 vanuit Gorinchem naar de A2 richting 's-Hertogenbosch.,,4.0,600,51.851105,5.2332377,2026-12-17 16:00,10005606585
+2026-12-17 16:34,A15,Stilstaand verkeer,Gorinchem - Ridderkerk,Op de verbindingsweg van de A15 vanuit Nijmegen naar de A27 richting Breda.,,5.0,400,51.846325,4.950328,2026-12-17 16:09,10005606646
+2026-12-17 16:34,A15,Stilstaand verkeer,Gorinchem - Ridderkerk,Tussen knooppunt Gorinchem en Hardinxveld-Giessendam (26).,,14.0,4500,51.832546,4.883756,2026-12-17 16:10,10005606640
+2026-12-17 16:34,A15,Stilstaand verkeer,Ridderkerk - Europoort,Tussen Hoogvliet (17) en Spijkenisse (16).,Defecte vrachtwagen,10.0,3900,51.870014,4.324929,2026-12-17 16:16,10005606693
+2026-12-17 16:34,A15,Langzaam rijdend verkeer,Nijmegen - Gorinchem,Tussen Echteld (34) en de brug over het Amsterdam-Rijnkanaal.,,5.0,2400,51.90369,5.455199,2026-12-17 16:31,10005606804
+2026-12-17 16:34,A16,Stilstaand verkeer op parallelrijbaan,Rotterdam - Breda,Op de parallelbaan. Tussen Rotterdam-Kralingen (26) en Rotterdam-Feijenoord (24).,,19.0,3900,51.893684,4.558517,2026-12-17 14:41,10005606259
+2026-12-17 16:34,A16,Langzaam rijdend verkeer,Breda - Rotterdam,Tussen Rotterdam-Kralingen (26) en de Rottemerentunnel.,,8.0,3400,51.959328,4.523804,2026-12-17 15:17,10005606359
+2026-12-17 16:34,A16,Langzaam rijdend verkeer,Breda - Rotterdam,Tussen Dordrecht-Willemsdorp (19) en de Drechttunnel.,,9.0,4300,51.80052,4.6499,2026-12-17 15:33,10005606419
+2026-12-17 16:34,A16,Langzaam rijdend verkeer,Rotterdam - Breda,Tussen knooppunt Ridderkerk-Zuid en Zwijndrecht (22).,,8.0,5300,51.815548,4.63173,2026-12-17 15:45,10005606486
+2026-12-17 16:34,A16,Langzaam rijdend verkeer,Breda - Rotterdam,Tussen Dordrecht-Centrum (21) en Hendrik-Ido-Ambacht (23).,,5.0,3700,51.839535,4.614666,2026-12-17 16:14,10005606674
+2026-12-17 16:34,A16,Langzaam rijdend verkeer,Rotterdam - Breda,Tussen knooppunt Terbregseplein en Capelle a/d IJssel (25).,,6.0,4300,51.91363,4.536034,2026-12-17 16:31,10005606805
+2026-12-17 16:34,A20,Stilstaand verkeer,Gouda - Hoek van Holland,Tussen knooppunt Terbregseplein en de Giessenbrug.,,24.0,5600,51.928165,4.430768,2026-12-17 14:11,10005606214
+2026-12-17 16:34,A20,Langzaam rijdend verkeer,Hoek van Holland - Gouda,Tussen Prins Alexander (16) en Moordrecht (18).,,11.0,4400,51.986702,4.630197,2026-12-17 15:12,10005606342
+2026-12-17 16:34,A20,Langzaam rijdend verkeer,Hoek van Holland - Gouda,Tussen knooppunt Kethelplein en de Giessenbrug.,,8.0,3300,51.927364,4.429153,2026-12-17 15:59,10005606570
+2026-12-17 16:34,A20,Stilstaand verkeer,Gouda - Hoek van Holland,Tussen knooppunt Gouwe en Nieuwerkerk aan den IJssel (17).,,6.0,2100,51.998924,4.649341,2026-12-17 16:29,10005606792
+2026-12-17 16:34,A27,Stilstaand verkeer,Utrecht - Gorinchem,Tussen knooppunt Everdingen en Lexmond (26).,,17.0,5100,51.95566,5.055882,2026-12-17 15:03,10005606315
+2026-12-17 16:34,A27,Stilstaand verkeer,Utrecht - Breda,Tussen Noordeloos (25) en de Merwedebrug.,,15.0,4500,51.831345,4.943858,2026-12-17 15:39,10005606446
+2026-12-17 16:34,A27,Langzaam rijdend verkeer,Utrecht - Gorinchem,Tussen De Bilt (30) en knooppunt Rijnsweerd.,,5.0,2100,52.08641,5.162286,2026-12-17 16:12,10005606657
+2026-12-17 16:34,A27,Stilstaand verkeer,Breda - Gorinchem,Tussen Hank (21) en Werkendam (23).,,9.0,3400,51.785385,4.928554,2026-12-17 16:17,10005606700
+2026-12-17 16:34,A27,Langzaam rijdend verkeer,Utrecht - Almere,Tussen Bilthoven (32) en Hilversum (33).,Defect voertuig,7.0,3100,52.20637,5.200425,2026-12-17 16:20,10005606720
+2026-12-17 16:34,A27,Stilstaand verkeer op parallelrijbaan,Gorinchem - Breda,Op de parallelbaan. Tussen knooppunt Gorinchem en Industriegebied Avelingen (24).,,11.0,900,51.838997,4.947202,2026-12-17 16:29,10005606793
+2026-12-17 16:34,A29,Langzaam rijdend verkeer,Rotterdam - Sabina,Tussen knooppunt Vaanplein en de Heinenoordtunnel.,,5.0,2400,51.844837,4.515446,2026-12-17 16:03,10005606595
+2026-12-17 16:34,A29,Langzaam rijdend verkeer,Sabina - Rotterdam,Tussen Numansdorp (22) en Oud-Beijerland (21).,,6.0,3100,51.786247,4.425659,2026-12-17 16:29,10005606794
+2026-12-17 16:34,A35,Langzaam rijdend verkeer,Enschede - Zwolle,Tussen Wierden (32) en Rijssen.,,7.0,2900,52.359768,6.547978,2026-12-17 16:28,10005606789
+2026-12-17 16:34,A35,Langzaam rijdend verkeer,Zwolle - Enschede,Tussen Hulsen/Nijverdal en Wierden (32).,,5.0,3800,52.35021,6.586204,2026-12-17 16:31,10005606810
+2026-12-17 16:34,A50,Langzaam rijdend verkeer,Arnhem - Oss,Tussen Heteren (18) en knooppunt Valburg.,,5.0,3600,51.903313,5.761225,2026-12-17 15:08,10005606326
+2026-12-17 16:34,A50,Langzaam rijdend verkeer,Eindhoven - Arnhem,Tussen Oss-Oost (16) en Ravenstein (17).,,7.0,3300,51.756706,5.624909,2026-12-17 16:19,10005606717
+2026-12-17 16:34,A50,Langzaam rijdend verkeer,Arnhem - Oss,Tussen knooppunt Ewijk en de Maasbrug.,,9.0,3800,51.80212,5.672889,2026-12-17 16:24,10005606751
+2026-12-17 16:34,A50,Langzaam rijdend verkeer,Arnhem - Oss,Tussen knooppunt Valburg en knooppunt Bankhoef.,,12.0,6400,51.84572,5.697513,2026-12-17 16:26,10005606771
+2026-12-17 16:34,A50,Langzaam rijdend verkeer,Eindhoven - Arnhem,Tussen knooppunt Paalgraven en de Maasbrug.,,6.0,3400,51.791348,5.65976,2026-12-17 16:27,10005606776
+2026-12-17 16:34,A50,Langzaam rijdend verkeer,Arnhem - Oss,Tussen knooppunt Grijsoord en de Rijnbrug.,,4.0,2400,51.96667,5.768792,2026-12-17 16:31,10005606809
+2026-12-17 16:34,A58,Langzaam rijdend verkeer,Tilburg - Breda,Tussen Tilburg-Reeshof (12) en Bavel (13).,,9.0,3900,51.557327,4.860099,2026-12-17 15:46,10005606502
+2026-12-17 16:34,A58,Langzaam rijdend verkeer,Bergen op Zoom - Breda,Tussen Etten-Leur-West (19) en Breda-West (16).,,5.0,2200,51.573025,4.674441,2026-12-17 16:30,10005606800
+2026-12-17 16:34,A59,Stilstaand verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Op de verbindingsweg van de A59 vanuit Waalwijk naar de A2 richting Utrecht.,,4.0,1200,51.72585,5.32191,2026-12-17 16:10,10005606671
+2026-12-17 16:34,A59,Langzaam rijdend verkeer,Knooppunt Zonzeel - 's-Hertogenbosch,Tussen Waalwijk (37) en de brug over het Afwateringskanaal.,,4.0,2400,51.694466,5.082005,2026-12-17 16:27,10005606777
+2026-12-17 16:34,A67,Langzaam rijdend verkeer,Belgische grens - Eindhoven,Tussen Valkenswaard (31) en knooppunt De Hogt.,,3.0,2000,51.400208,5.409347,2026-12-17 16:30,10005606801
+2026-12-17 16:34,A73,Stilstaand verkeer op parallelrijbaan,Nijmegen - Maasbracht,Op de parallelbaan. Tussen knooppunt Zaarderheiken en Maasbree (14).,,11.0,2000,51.378296,6.122474,2026-12-17 16:25,10005606760
+2026-12-17 16:34,N2,Langzaam rijdend verkeer,Batadorp - Leenderheide,Tussen Veldhoven (31) en A67: De Hogt/Randweg N2-Zuid.,,4.0,2600,51.40517,5.433866,2026-12-17 16:30,10005606803
+2026-12-17 16:34,N35,Langzaam rijdend verkeer,Almelo - Duitse grens,Tussen Enschede (25) en Enschede-Oost.,,6.0,2700,52.2017,6.928022,2026-12-17 16:19,10005606718
+2026-12-17 16:34,N44,Stilstaand verkeer,Amsterdam - Den Haag,Tussen knooppunt Ommedijk en Voorschoten.,,17.0,2200,52.141827,4.414984,2026-12-17 15:51,10005606522
+2026-12-17 16:34,N57,Langzaam rijdend verkeer,Rotterdam - Voorne-Putten,Tussen Brielle-Noord en Hellevoetsluis/Oudenhoorn.,,9.0,3600,51.85744,4.124384,2026-12-17 16:03,10005606598
