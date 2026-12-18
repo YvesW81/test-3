@@ -332,3 +332,5 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-17 16:34,N57,Langzaam rijdend verkeer,Rotterdam - Voorne-Putten,Tussen Brielle-Noord en Hellevoetsluis/Oudenhoorn.,,9.0,3600,51.85744,4.124384,2026-12-17 16:03,10005606598
 2026-12-17 20:55,A28,Stilstaand verkeer,Amersfoort - Utrecht,Tussen Den Dolder (3) en Utrecht-Science Park (2).,Ongeval met vrachtwagen,7.0,2600,52.09867,5.210093,2026-12-17 17:56,10005607187
 2026-12-18 00:20,A1,Stilstaand verkeer,Amsterdam - Amersfoort,Tussen Blaricum (8) en Hotel/Restaurant De Witte Bergen (9a).,Wegwerkzaamheden,7.0,2100,52.24499,5.217327,2026-12-17 22:27,10005607277
+2026-12-18 09:43,A15,Stilstaand verkeer,Ridderkerk - Europoort,Tussen Havens 5700-6200 (10) en Havens 6200-7000 (9).,Door verkeerssituatie gewijzigd,7.0,2100,51.93658,4.125259,2026-12-18 06:17,10005607299
+2026-12-18 09:43,A73,Stilstaand verkeer,Maasbracht - Nijmegen,Tussen Venray (9) en Vierlingsbeek (7).,Defecte vrachtwagen,17.0,3700,51.55569,5.991975,2026-12-18 08:01,10005607327
