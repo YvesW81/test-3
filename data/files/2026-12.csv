@@ -376,3 +376,7 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-18 16:23,N57,Langzaam rijdend verkeer,Rotterdam - Voorne-Putten,Tussen Brielle/Zwartewaal en Hellevoetsluis/Oudenhoorn.,,4.0,2500,51.858013,4.136448,2026-12-18 16:20,10005608184
 2026-12-18 20:55,A1,Stilstaand verkeer,Hengelo - Osnabrück,Tussen Oldenzaal-Zuid (33) en Duitsland.,Door grenscontrole,33.0,5800,52.31377,7.043839,2026-12-18 10:57,10005607384
 2026-12-19 09:08,A1,Stilstaand verkeer,Hengelo - Osnabrück,Tussen De Lutte (34) en Duitsland.,Door grenscontrole,10.0,2700,52.31377,7.043839,2026-12-19 05:30,10005608430
+2026-12-19 15:04,A1,Langzaam rijdend verkeer,Apeldoorn - Amsterdam,Tussen Barneveld (15) en Hoevelaken (14).,,5.0,2400,52.163425,5.505078,2026-12-19 14:59,10005608617
+2026-12-19 15:04,A9,Langzaam rijdend verkeer,Diemen - Amstelveen,Tussen knooppunt Holendrecht en Amstelveen (4).,Extra verkeersdrukte door wegwerkzaamheden elders,5.0,2400,52.29261,4.898083,2026-12-19 13:16,10005608577
+2026-12-19 15:04,A10,Stilstaand verkeer,Knooppunt Coenplein - Knooppunt Amstel,Tussen Amsterdam-Nieuwendam (15) en knooppunt Watergraafsmeer.,Wegwerkzaamheden,11.0,2400,52.362766,4.969573,2026-12-19 12:29,10005608559
+2026-12-19 15:04,A67,Stilstaand verkeer,Venlo - Eindhoven,Tussen Someren (35) en Geldrop (34).,,7.0,2300,51.42277,5.638611,2026-12-19 14:57,10005608616
