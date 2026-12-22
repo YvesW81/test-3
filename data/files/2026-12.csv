@@ -384,3 +384,6 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-21 08:50,A2,Stilstaand verkeer,Maastricht - Eindhoven,Tussen Ulestraten (50) en knooppunt Kerensheide.,Ongeval(len),26.0,3900,50.972088,5.78778,2026-12-21 07:59,10005608860
 2026-12-21 18:29,A4,Stilstaand verkeer,Rotterdam - Den Haag,Tussen knooppunt Kethelplein en Delft (14).,Ongeval(len),28.0,4100,51.97959,4.332762,2026-12-21 17:42,10005609139
 2026-12-21 18:29,A50,Langzaam rijdend verkeer,Arnhem - Oss,Tussen knooppunt Valburg en knooppunt Ewijk.,Ongeval(len),5.0,2200,51.863804,5.717997,2026-12-21 16:44,10005609057
+2026-12-22 12:55,A1,Stilstaand verkeer,Hengelo - Osnabrück,Tussen Oldenzaal-Zuid (33) en Duitsland.,Door grenscontrole,11.0,4300,52.31377,7.043839,2026-12-22 11:50,10005609229
+2026-12-22 12:55,A2,Stilstaand verkeer,Eindhoven - Maastricht,Tussen Roosteren (46) en Born (47).,,11.0,3000,51.043915,5.825967,2026-12-22 12:43,10005609241
+2026-12-22 12:55,A76,Stilstaand verkeer,Geleen - Keulen,Tussen Simpelveld (7) en Duitsland.,Door grenscontrole,9.0,2100,50.81876,6.024742,2026-12-22 09:56,10005609207
