@@ -387,3 +387,8 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-22 12:55,A1,Stilstaand verkeer,Hengelo - Osnabrück,Tussen Oldenzaal-Zuid (33) en Duitsland.,Door grenscontrole,11.0,4300,52.31377,7.043839,2026-12-22 11:50,10005609229
 2026-12-22 12:55,A2,Stilstaand verkeer,Eindhoven - Maastricht,Tussen Roosteren (46) en Born (47).,,11.0,3000,51.043915,5.825967,2026-12-22 12:43,10005609241
 2026-12-22 12:55,A76,Stilstaand verkeer,Geleen - Keulen,Tussen Simpelveld (7) en Duitsland.,Door grenscontrole,9.0,2100,50.81876,6.024742,2026-12-22 09:56,10005609207
+2026-12-23 11:52,A20,Stilstaand verkeer,Gouda - Hoek van Holland,Tussen knooppunt Gouwe en Nieuwerkerk aan den IJssel (17).,,6.0,2400,51.997017,4.646387,2026-12-23 11:33,10005609509
+2026-12-23 11:52,A28,Stilstaand verkeer,Amersfoort - Zwolle,Tussen knooppunt Hattemerbroek en Zwolle-Zuid (18).,Ongeval(len),6.0,2400,52.50202,6.0587,2026-12-23 11:48,10005609519
+2026-12-23 11:52,A50,Stilstaand verkeer,Apeldoorn - Arnhem,Tussen Hoenderloo (22) en knooppunt Waterberg.,Bergingswerkzaamheden,18.0,4500,52.051346,5.936973,2026-12-23 10:57,10005609494
+2026-12-23 11:52,A58,Langzaam rijdend verkeer,Tilburg - Breda,Tussen knooppunt Sint Annabosch en knooppunt Galder.,,11.0,6400,51.52811,4.741994,2026-12-23 11:25,10005609504
+2026-12-23 11:52,A76,Stilstaand verkeer,Geleen - Keulen,Tussen Simpelveld (7) en Duitsland.,Door grenscontrole,8.0,2100,50.81876,6.024742,2026-12-23 11:45,10005609515
