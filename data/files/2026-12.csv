@@ -392,3 +392,7 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-23 11:52,A50,Stilstaand verkeer,Apeldoorn - Arnhem,Tussen Hoenderloo (22) en knooppunt Waterberg.,Bergingswerkzaamheden,18.0,4500,52.051346,5.936973,2026-12-23 10:57,10005609494
 2026-12-23 11:52,A58,Langzaam rijdend verkeer,Tilburg - Breda,Tussen knooppunt Sint Annabosch en knooppunt Galder.,,11.0,6400,51.52811,4.741994,2026-12-23 11:25,10005609504
 2026-12-23 11:52,A76,Stilstaand verkeer,Geleen - Keulen,Tussen Simpelveld (7) en Duitsland.,Door grenscontrole,8.0,2100,50.81876,6.024742,2026-12-23 11:45,10005609515
+2026-12-25 16:41,A12,Stilstaand verkeer,Utrecht - Den Haag,Tussen knooppunt Lunetten en Nieuwegein (16).,Ongeval(len),42.0,4900,52.061703,5.087688,2026-12-25 15:55,10005609999
+2026-12-25 16:41,A12,Stilstaand verkeer,Arnhem - Duitse grens,Tussen Zevenaar (29) en knooppunt Oud-Dijk.,Bergingswerkzaamheden,23.0,3400,51.9195,6.129419,2026-12-25 16:20,10005610009
+2026-12-25 16:41,A12,Langzaam rijdend verkeer op parallelrijbaan,Utrecht - Den Haag,Op de parallelbaan. Tussen knooppunt Lunetten en Kanaleneiland (17).,,7.0,3300,52.059048,5.111826,2026-12-25 16:35,10005610015
+2026-12-25 16:41,A27,Stilstaand verkeer,Utrecht - Gorinchem,Op de verbindingsweg van de A27 vanuit Hilversum naar de A12 richting Den Haag.,,15.0,1000,52.054947,5.1355324,2026-12-25 16:05,10005610005
