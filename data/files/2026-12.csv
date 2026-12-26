@@ -396,3 +396,17 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-25 16:41,A12,Stilstaand verkeer,Arnhem - Duitse grens,Tussen Zevenaar (29) en knooppunt Oud-Dijk.,Bergingswerkzaamheden,23.0,3400,51.9195,6.129419,2026-12-25 16:20,10005610009
 2026-12-25 16:41,A12,Langzaam rijdend verkeer op parallelrijbaan,Utrecht - Den Haag,Op de parallelbaan. Tussen knooppunt Lunetten en Kanaleneiland (17).,,7.0,3300,52.059048,5.111826,2026-12-25 16:35,10005610015
 2026-12-25 16:41,A27,Stilstaand verkeer,Utrecht - Gorinchem,Op de verbindingsweg van de A27 vanuit Hilversum naar de A12 richting Den Haag.,,15.0,1000,52.054947,5.1355324,2026-12-25 16:05,10005610005
+2026-12-26 14:57,A1,Stilstaand verkeer,Apeldoorn - Amsterdam,Tussen Stroe (17) en Hoevelaken (14).,,24.0,6400,52.16703,5.559619,2026-12-26 13:19,10005610159
+2026-12-26 14:57,A2,Stilstaand verkeer,Eindhoven - Maastricht,Tussen Leenderheide/Randweg N2 en Leende (35).,,14.0,4700,51.343327,5.554521,2026-12-26 12:01,10005610079
+2026-12-26 14:57,A2,Langzaam rijdend verkeer,Utrecht - 's-Hertogenbosch,Tussen Culemborg (13) en Zaltbommel (17).,,25.0,12900,51.80452,5.258682,2026-12-26 13:55,10005610205
+2026-12-26 14:57,A2,Langzaam rijdend verkeer,'s-Hertogenbosch - Utrecht,Tussen knooppunt Hintham en de Maasbrug.,,6.0,3800,51.735416,5.308203,2026-12-26 14:29,10005610261
+2026-12-26 14:57,A6,Stilstaand verkeer,Emmeloord - Joure,Tussen Emmeloord (15) en Lemmer (17).,Verkeerssituatie gewijzigd als gevolg van wegwerkzaamheden,12.0,3200,52.773605,5.761787,2026-12-26 11:49,10005610074
+2026-12-26 14:57,A12,Langzaam rijdend verkeer,Duitse grens - Arnhem,Tussen Beek (30) en Zevenaar (29).,Eerder ongeval,6.0,2800,51.929607,6.108824,2026-12-26 12:37,10005610120
+2026-12-26 14:57,A12,Langzaam rijdend verkeer,Duitse grens - Utrecht,Tussen knooppunt Velperbroek en knooppunt Waterberg.,,11.0,4600,52.017483,5.913404,2026-12-26 13:01,10005610141
+2026-12-26 14:57,A12,Stilstaand verkeer,Utrecht - Arnhem,Tussen Ede (24) en Oosterbeek (25).,Onwelwording,18.0,4800,52.022068,5.778619,2026-12-26 14:17,10005610240
+2026-12-26 14:57,A20,Langzaam rijdend verkeer,Hoek van Holland - Gouda,Tussen Prins Alexander (16) en Moordrecht (18).,,5.0,2600,51.984814,4.627198,2026-12-26 14:48,10005610288
+2026-12-26 14:57,A27,Stilstaand verkeer,Breda - Gorinchem,Tussen Hank (21) en de Merwedebrug.,Defect voertuig,85.0,9500,51.828068,4.942796,2026-12-26 14:18,10005610243
+2026-12-26 14:57,A27,Stilstaand verkeer,Utrecht - Breda,Tussen Noordeloos (25) en de Merwedebrug.,Defect voertuig,15.0,3300,51.82685,4.942246,2026-12-26 14:27,10005610259
+2026-12-26 14:57,A27,Langzaam rijdend verkeer,Utrecht - Gorinchem,Tussen knooppunt Everdingen en Noordeloos (25).,,13.0,5900,51.942066,5.00637,2026-12-26 14:48,10005610289
+2026-12-26 14:57,A28,Stilstaand verkeer,Utrecht - Zwolle,Tussen Amersfoort (8) en Amersfoort-Vathorst (8a).,,6.0,2400,52.185642,5.438263,2026-12-26 14:28,10005610260
+2026-12-26 14:57,A73,Stilstaand verkeer,Nijmegen - Maasbracht,Tussen Boxmeer (6) en Vierlingsbeek (7).,,9.0,2300,51.583824,5.98079,2026-12-26 14:48,10005610292
