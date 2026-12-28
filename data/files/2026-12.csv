@@ -412,3 +412,7 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-26 14:57,A73,Stilstaand verkeer,Nijmegen - Maasbracht,Tussen Boxmeer (6) en Vierlingsbeek (7).,,9.0,2300,51.583824,5.98079,2026-12-26 14:48,10005610292
 2026-12-27 15:52,A76,Stilstaand verkeer,Geleen - Keulen,Tussen Simpelveld (7) en Duitsland.,Door grenscontrole,16.0,1900,50.81876,6.024742,2026-12-27 15:37,10005610480
 2026-12-27 20:23,A28,Langzaam rijdend verkeer,Amersfoort - Zwolle,Tussen Elspeet (14) en 't Harde (16).,Ongeval(len),4.0,2400,52.38217,5.828053,2026-12-27 20:06,10005610499
+2026-12-28 11:27,A1,Stilstaand verkeer,Apeldoorn - Amsterdam,Tussen Voorthuizen (16) en Hoevelaken (14).,Ongeval(len),38.0,4400,52.16325,5.530063,2026-12-28 10:59,10005610550
+2026-12-28 11:27,A6,Langzaam rijdend verkeer,Joure - Emmeloord,Tussen Lemmer (17) en Bant (16).,Verkeerssituatie gewijzigd als gevolg van wegwerkzaamheden,9.0,4100,52.817997,5.743573,2026-12-28 11:20,10005610564
+2026-12-28 11:27,A12,Stilstaand verkeer,Duitse grens - Arnhem,Tussen Beek (30) en Zevenaar (29).,,7.0,2400,51.918167,6.132445,2026-12-28 11:20,10005610563
+2026-12-28 11:27,A73,Stilstaand verkeer,Nijmegen - Maasbracht,Tussen Boxmeer (6) en Venray-Noord (8).,Spoedreparatie,22.0,4900,51.578384,5.986244,2026-12-28 10:29,10005610534
