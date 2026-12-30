@@ -421,3 +421,19 @@ tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,star
 2026-12-29 12:35,N35,Langzaam rijdend verkeer,Duitse grens - Almelo,Tussen Nederland en Enschede (25).,Politieactie,5.0,2600,52.20062,6.885979,2026-12-29 10:08,10005610848
 2026-12-29 20:04,A1,Stilstaand verkeer,Hengelo - Osnabrück,Tussen De Lutte (34) en Duitsland.,Door grenscontrole,7.0,2200,52.31377,7.043839,2026-12-29 14:58,10005610959
 2026-12-30 08:00,A2,Stilstaand verkeer,Maastricht - Eindhoven,Tussen Valkenswaard (34) en Leenderheide/Randweg N2.,Eerder pechgeval,10.0,2100,51.363014,5.530596,2026-12-30 07:46,10005611060
+2026-12-30 16:00,A1,Langzaam rijdend verkeer,Hengelo - Osnabrück,Tussen De Lutte (34) en Duitsland.,Door grenscontrole,5.0,2100,52.31377,7.043839,2026-12-30 14:58,10005611380
+2026-12-30 16:00,A2,Stilstaand verkeer,Eindhoven - Maastricht,Tussen knooppunt Batadorp en knooppunt De Hogt.,Eerder ongeval,6.0,2300,51.46198,5.407367,2026-12-30 15:07,10005611394
+2026-12-30 16:00,A6,Stilstaand verkeer,Emmeloord - Joure,Tussen Emmeloord (15) en Bant (16).,Eerder ongeval,26.0,3300,52.76361,5.764907,2026-12-30 14:51,10005611364
+2026-12-30 16:00,A12,Stilstaand verkeer,Duitse grens - Arnhem,Tussen knooppunt Oud-Dijk en Zevenaar (29).,,7.0,2800,51.94293,6.081261,2026-12-30 11:33,10005611139
+2026-12-30 16:00,A12,Stilstaand verkeer,Duitse grens - Arnhem,Tussen Beek (30) en Zevenaar (29).,,8.0,2600,51.918983,6.130761,2026-12-30 15:45,10005611452
+2026-12-30 16:00,A15,Langzaam rijdend verkeer,Gorinchem - Ridderkerk,Tussen Sliedrecht-Oost (25) en Sliedrecht-West (24).,,6.0,3500,51.832207,4.742177,2026-12-30 15:50,10005611459
+2026-12-30 16:00,A16,Stilstaand verkeer op parallelrijbaan,Rotterdam - Breda,Op de parallelbaan. Tussen Rotterdam-Kralingen (26) en Rotterdam-Feijenoord (24).,,14.0,3900,51.893684,4.558517,2026-12-30 14:57,10005611377
+2026-12-30 16:00,A16,Langzaam rijdend verkeer,Rotterdam - Breda,Tussen knooppunt Terbregseplein en Capelle a/d IJssel (25).,,4.0,2200,51.91118,4.537643,2026-12-30 15:55,10005611467
+2026-12-30 16:00,A20,Stilstaand verkeer,Gouda - Hoek van Holland,Tussen knooppunt Terbregseplein en de Giessenbrug.,,9.0,2900,51.92793,4.430193,2026-12-30 15:11,10005611403
+2026-12-30 16:00,A28,Stilstaand verkeer,Amersfoort - Zwolle,Tussen Ermelo (12) en Elspeet (14).,Spoedreparatie,28.0,4600,52.34282,5.701633,2026-12-30 12:31,10005611190
+2026-12-30 16:00,A28,Stilstaand verkeer,Zwolle - Amersfoort,Tussen Elspeet (14) en Harderwijk (13).,,24.0,5100,52.3431,5.702938,2026-12-30 15:19,10005611412
+2026-12-30 16:00,A58,Langzaam rijdend verkeer,Eindhoven - Tilburg,Tussen Oirschot (8) en Moergestel (9).,,11.0,6100,51.52864,5.203808,2026-12-30 15:45,10005611453
+2026-12-30 16:00,A73,Stilstaand verkeer,Maasbracht - Nijmegen,Tussen Haps (5) en de Maasbrug.,,15.0,3200,51.736053,5.845016,2026-12-30 15:41,10005611448
+2026-12-30 16:00,A73,Langzaam rijdend verkeer,Maasbracht - Nijmegen,Tussen Belfeld (17) en Venlo-West (13).,,7.0,4500,51.374695,6.123414,2026-12-30 15:55,10005611468
+2026-12-30 16:00,A76,Stilstaand verkeer,Geleen - Keulen,Tussen Simpelveld (7) en Duitsland.,Door grenscontrole,12.0,1700,50.81876,6.024742,2026-12-30 15:52,10005611464
+2026-12-30 16:00,N2,Langzaam rijdend verkeer,Batadorp - Leenderheide,Tussen Eindhoven Airport (29) en Veldhoven (31).,,7.0,3400,51.430973,5.427178,2026-12-30 15:49,10005611458
