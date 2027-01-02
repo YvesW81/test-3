@@ -1,0 +1,5 @@
+tijdstip,weg,titel,richting,traject,oorzaak,vertraging_min,lengte_m,lat,lon,start_tijd,file_id
+2027-01-02 13:39,A1,Stilstaand verkeer,Hengelo - Osnabrück,Tussen De Lutte (34) en Duitsland.,Door grenscontrole,7.0,2100,52.31377,7.043839,2027-01-02 11:15,10005611791
+2027-01-02 13:39,A12,Stilstaand verkeer,Arnhem - Duitse grens,Tussen knooppunt Velperbroek en Zevenaar (29).,,14.0,5200,51.955086,6.043948,2027-01-02 11:31,10005611796
+2027-01-02 13:39,A12,Langzaam rijdend verkeer,Duitse grens - Arnhem,Tussen knooppunt Oud-Dijk en Duiven (28).,,8.0,3900,51.9469,6.070237,2027-01-02 13:17,10005611831
+2027-01-02 13:39,A76,Stilstaand verkeer,Geleen - Keulen,Tussen Simpelveld (7) en Duitsland.,Door grenscontrole,31.0,2700,50.81876,6.024742,2027-01-02 12:06,10005611812
